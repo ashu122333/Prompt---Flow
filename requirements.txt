@@ -1,0 +1,9 @@
+google-generativeai==0.7.2
+sounddevice==0.4.7
+scipy==1.13.1
+python-dotenv==1.0.1
+pynput==1.7.7
+pystray==0.19.5
+Pillow==10.3.0
+pyperclip==1.9.0
+PyQt5==5.15.10
